@@ -1,0 +1,5 @@
+- Habit setup & management: Users can create, edit, pause/archieve, and delete habits with a name, optional notes, and a desired frequency (e.g., daily or specific days of week).
+- Daily check-ins: Users can mark a habit as completed for a given day, undo a mistaken check-in, and view completion status for today and recent days.
+- Streaks & progress visibility: For each habit, the product shows the current streak, longest streak, and a simple history view (e.g., calendar or list) so users can understand consistency over time.
+- Gentle reminders: Users can opt into reminders per habit (or globally), choose reminder time(s) and days, snooze/dismiss reminders, and adjust reminder tone so notifications feel supportive rather than punitive.
+- Home dashboard: Users see an at-a-glance “today” view listing habits due today, what’s already completed, what’s left, and lightweight encouragement messaging when they miss a day (no shaming; clear next step to resume).
